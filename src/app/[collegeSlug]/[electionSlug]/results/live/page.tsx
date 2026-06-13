@@ -1,0 +1,2 @@
+const rows=[['Asha Rao',342],['Kabir Menon',318],['Meera Singh',60]];
+export default function LiveResults(){return <main className="shell"><section className="hero"><p className="eyebrow">Counting ceremony · sound off by default</p><h1>Student Union Election 2026</h1><p>428 of 720 sealed ballots counted. Deterministic replay sequence locked; administrators cannot change the order.</p>{rows.map(([n,v])=><div key={n as string}><strong>{n}</strong><div className="bar"><span style={{width:`${Number(v)/4}%`}}/></div><p>{v} votes</p></div>)}</section></main>}

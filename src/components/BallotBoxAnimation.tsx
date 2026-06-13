@@ -1,0 +1,1 @@
+export function BallotBoxAnimation(){return <div className="ballot-animation" aria-label="Ballot folding into a sealed ballot box"><div className="paper-slip"/><div className="ballot-box">SEALED</div></div>}
