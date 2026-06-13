@@ -1,0 +1,1 @@
+export default function Kiosk(){return <main className="shell"><section className="hero"><p className="eyebrow">Supervised kiosk mode</p><h1>Ready for the next voter.</h1><p>One temporary ballot session can be released at a time. After sealing, local state is cleared and the booth automatically resets.</p><button>Release one ballot session</button></section></main>}

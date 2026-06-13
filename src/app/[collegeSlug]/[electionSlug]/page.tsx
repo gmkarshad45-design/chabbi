@@ -1,0 +1,4 @@
+import { CandidateCard } from '@/components/CandidateCard';
+import { BallotBoxAnimation } from '@/components/BallotBoxAnimation';
+const candidates=['Asha Rao','Kabir Menon','Meera Singh'];
+export default function Ballot(){return <main className="shell"><section className="hero"><p className="eyebrow">Demo mode · Position 1 of 4</p><h1>Student Union Election 2026</h1><p>Enter a single-use code, select privately, confirm, and seal. Candidate choices are encrypted before storage.</p><div className="grid">{candidates.map((c,i)=><CandidateCard key={c} name={c} position="Chairperson" party={['Unity Panel','Campus Voice','Progress Forum'][i]} symbol={['🌸','📚','⭐'][i]} selected={i===0}/>)}</div><h2>Confirm and seal your ballot?</h2><button>Seal ballot</button><BallotBoxAnimation/></section></main>}

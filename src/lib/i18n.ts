@@ -1,0 +1,1 @@
+export const messages = { en: { seal:'Confirm and seal your ballot?', success:'Your ballot has been sealed successfully.', ready:'Ready for the next voter.' }, hi: { seal:'क्या आप अपना मतपत्र सील करना चाहते हैं?', success:'आपका मतपत्र सफलतापूर्वक सील कर दिया गया है।', ready:'अगले मतदाता के लिए तैयार।' } };
